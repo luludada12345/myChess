@@ -1,0 +1,44 @@
+# --- 操作系统 ---
+.DS_Store
+Thumbs.db
+
+# --- 编辑器 / IDE ---
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- 日志 / 临时文件 ---
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+
+# --- 环境变量 / 密钥 (不要提交敏感信息) ---
+.env
+.env.*
+*.pem
+*.key
+
+# --- Node.js ---
+node_modules/
+dist/
+build/
+.npm/
+coverage/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# --- Java / 其他构建产物 ---
+target/
+out/
+*.class
